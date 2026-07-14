@@ -1370,5 +1370,9 @@
   "neuroVoltage": {
     "name": "Neuro Voltage",
     "description": "Boosts the power of damaging moves, but each successful hit costs some of this Pokemon's max HP."
+  },
+  "samuraiHeart": {
+    "name": "Samurai Heart",
+    "description": "After being hit by an opposing damaging move, this Pokemon's Fire-type moves are powered up by 50% for the rest of the battle."
   }
 }
